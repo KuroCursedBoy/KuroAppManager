@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KuroAppManager</string>
+    <string name="btn_media_control">Control Multimedia</string>
+    <string name="title_media_control">Control Remoto Multimedia</string>
+    <string name="status_disconnected">Estado: Desconectado</string>
+    <string name="status_connecting">Estado: Conectando…</string>
+    <string name="status_connected">Estado: Conectado a %s</string>
+    <string name="btn_select_device">Conectar Dispositivo Bluetooth</string>
+    <string name="section_playback">Reproducción</string>
+    <string name="section_volume">Volumen</string>
+    <string name="section_brightness">Brillo</string>
+    <string name="btn_play_pause">Play / Pausa</string>
+    <string name="btn_previous">Anterior</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="btn_vol_up">Subir Volumen (+)</string>
+    <string name="btn_vol_down">Bajar Volumen (-)</string>
+    <string name="btn_mute">Silenciar</string>
+    <string name="btn_brightness_up">Subir Brillo (+)</string>
+    <string name="btn_brightness_down">Bajar Brillo (-)</string>
+    <string name="no_paired_devices">No hay dispositivos Bluetooth enlazados.</string>
+    <string name="select_device_dialog">Seleccionar dispositivo enlazado</string>
+</resources>
